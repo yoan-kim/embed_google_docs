@@ -1,0 +1,6 @@
+{
+  "name": "DocuSpace — Google Docs 협업 워크스페이스",
+  "description": "Google Docs 문서를 임베드하고 내 Google Drive 문서 연동, 분할 화면 비교, 메모/할 일/링크 관리 및 GitHub Pages 자동 배포를 지원하는 프로젝트 워크스페이스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
